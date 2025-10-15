@@ -1,0 +1,12 @@
+/Users/nachz/Desktop/Projects/keogpt/backend/src/main/java/com/keogpt/dto/MessageDto.java
+/Users/nachz/Desktop/Projects/keogpt/backend/src/main/java/com/keogpt/config/WebConfig.java
+/Users/nachz/Desktop/Projects/keogpt/backend/src/main/java/com/keogpt/model/Conversation.java
+/Users/nachz/Desktop/Projects/keogpt/backend/src/main/java/com/keogpt/dto/ChatRequest.java
+/Users/nachz/Desktop/Projects/keogpt/backend/src/main/java/com/keogpt/dto/ChatResponse.java
+/Users/nachz/Desktop/Projects/keogpt/backend/src/main/java/com/keogpt/model/Message.java
+/Users/nachz/Desktop/Projects/keogpt/backend/src/main/java/com/keogpt/service/OpenAIResponse.java
+/Users/nachz/Desktop/Projects/keogpt/backend/src/main/java/com/keogpt/service/OpenAIRequest.java
+/Users/nachz/Desktop/Projects/keogpt/backend/src/main/java/com/keogpt/repository/ConversationRepository.java
+/Users/nachz/Desktop/Projects/keogpt/backend/src/main/java/com/keogpt/controller/ChatController.java
+/Users/nachz/Desktop/Projects/keogpt/backend/src/main/java/com/keogpt/KeogptApplication.java
+/Users/nachz/Desktop/Projects/keogpt/backend/src/main/java/com/keogpt/service/ChatService.java

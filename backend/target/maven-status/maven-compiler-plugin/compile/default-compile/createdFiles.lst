@@ -1,0 +1,15 @@
+com/keogpt/service/OpenAIRequest.class
+com/keogpt/service/OpenAIResponse$Choice.class
+com/keogpt/service/OpenAIResponse.class
+com/keogpt/model/Conversation.class
+com/keogpt/service/ChatService.class
+com/keogpt/KeogptApplication.class
+com/keogpt/dto/ChatRequest.class
+com/keogpt/config/WebConfig.class
+com/keogpt/model/Message.class
+com/keogpt/service/OpenAIRequest$OpenAIMessage.class
+com/keogpt/dto/ChatResponse.class
+com/keogpt/service/OpenAIResponse$Choice$Message.class
+com/keogpt/controller/ChatController.class
+com/keogpt/repository/ConversationRepository.class
+com/keogpt/dto/MessageDto.class
